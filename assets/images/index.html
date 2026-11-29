@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio of Majbaul Hossain Bhuiyan — Executive, Company Secretariat &amp; Share at Biopharma Limited. Corporate governance, finance and MIS.">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<title>Majbaul Hossain Bhuiyan — Company Secretariat &amp; Share</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&amp;family=Josefin+Sans:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+:root{--bg:#f7f6f2;--surface:#fff;--text:#1b1f23;--muted:#5d6670;--accent:#4f46e5;--accent-soft:#e6e5fc;--line:#e4e2da;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101615;--surface:#172120;--text:#ecf1ef;--muted:#9aa8a4;--accent:#a5b4fc;--accent-soft:#25244a;--line:#263431;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101615;--surface:#172120;--text:#ecf1ef;--muted:#9aa8a4;--accent:#a5b4fc;--accent-soft:#25244a;--line:#263431;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0}
+a{color:var(--accent)}
+.wrap{--pad:clamp(18px,5vw,72px);width:100%;max-width:100%;margin:0;padding:0 var(--pad)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);margin:0 calc(var(--pad)*-1);gap:8px 16px;flex-wrap:wrap;position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);box-shadow:0 1px 0 var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav .logo{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:1.15rem}
+nav ul{display:flex;gap:16px;flex-wrap:wrap;list-style:none;margin:0;padding:0;font-size:.92rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--accent)}
+.hero{padding:56px 0 48px}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:5px 13px;border-radius:99px;font-size:.82rem;font-weight:600;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);margin-bottom:14px}
+.hero p{max-width:620px;color:var(--muted);font-size:1.08rem;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:11px 22px;border-radius:10px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--bg)}
+section{padding:42px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;margin-bottom:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:16px}
+.card h3{font-size:1.2rem}
+.meta{color:var(--muted);font-size:.9rem;margin:4px 0 12px}
+.card p{margin:0}
+.card ul{margin:10px 0 0;padding-left:20px}
+.card li{margin-bottom:5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--surface);border:1px solid var(--line);padding:8px 16px;border-radius:99px;font-size:.92rem}
+.contact{text-align:center}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 22px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 0 40px;border-top:1px solid var(--line)}
+body{overflow-x:hidden}
+.hero{position:relative}
+.blob{position:absolute;z-index:-1;width:320px;height:320px;border-radius:50%;background:var(--accent);opacity:.14;filter:blur(60px);top:-30px;right:-60px;animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-70px,50px) scale(1.25)}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 40%,transparent)}50%{box-shadow:0 0 0 8px transparent}}
+.hero>:not(.blob){opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .tag{animation:up .8s .05s cubic-bezier(.2,.7,.2,1) forwards,pulse 2.6s 1s infinite}
+.hero h1{animation-delay:.2s}.hero p{animation-delay:.35s}.hero .btns{animation-delay:.5s}
+.hero h1{background:linear-gradient(90deg,var(--text) 0%,var(--accent) 50%,var(--text) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .8s .2s cubic-bezier(.2,.7,.2,1) forwards,shine 6s 1.2s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
+.card,.chip,.btn{transition:translate .25s,box-shadow .25s,border-color .25s,background .25s}
+.card:hover{translate:0 -5px;border-color:var(--accent);box-shadow:0 14px 30px -16px color-mix(in srgb,var(--accent) 55%,transparent)}
+.chip:hover{translate:0 -3px;border-color:var(--accent)}
+.btn:hover{translate:0 -3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero>*{opacity:1!important}html.js .reveal{opacity:1;transform:none}}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.cert{padding:14px;margin:0}.cert h3{font-size:1.05rem;margin:14px 6px 0}.cert .meta{margin:4px 6px 4px}
+.thumb{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:none;cursor:zoom-in}
+.thumb img{display:block;width:100%;height:auto;transition:scale .4s}.thumb:hover img{scale:1.05}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center;padding:24px;animation:fade .25s;cursor:zoom-out}
+.lb img{max-width:100%;max-height:100%;border-radius:10px;animation:pop .3s cubic-bezier(.2,.7,.2,1)}
+@keyframes fade{from{opacity:0}}@keyframes pop{from{opacity:0;transform:scale(.92)}}
+.role{font-family:Fraunces,Georgia,serif;font-size:clamp(1.15rem,3.4vw,1.6rem);color:var(--accent);margin:0 0 16px;min-height:1.6em}
+.cursor{display:inline-block;width:2px;height:1.1em;background:var(--accent);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.verify{display:inline-block;margin:10px 6px 4px;padding:7px 16px;border:1px solid var(--accent);border-radius:8px;font-size:.88rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.verify:hover{background:var(--accent);color:var(--bg)}
+button.btn{background:none;color:var(--accent);font:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
+.mail{font-weight:500;color:var(--text)!important}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));translate:-50% 20px;background:var(--text);color:var(--bg);padding:10px 20px;border-radius:99px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,translate .25s;z-index:60}
+.toast.on{opacity:1;translate:-50% 0}
+.icons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btns{align-items:center}
+.ibtn{width:54px;height:54px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--surface);color:var(--accent);cursor:pointer;padding:0;transition:translate .25s,background .25s,color .25s,box-shadow .25s}
+.ibtn svg{width:24px;height:24px}
+.ibtn svg.st{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ibtn:hover,.ibtn:focus-visible{background:var(--c,var(--accent));color:#fff;border-color:transparent;translate:0 -4px;box-shadow:0 10px 20px -10px var(--c,var(--accent))}
+.ibtn.p{background:var(--accent);color:var(--bg);border-color:transparent}
+:root{--glow:color-mix(in srgb,var(--accent) 55%,transparent)}
+.card:hover{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 0 28px var(--glow)}
+.chip:hover{color:var(--accent);border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 0 18px var(--glow)}
+.btn:hover{box-shadow:0 0 0 1px var(--accent),0 0 24px var(--glow)}
+.verify:hover{box-shadow:0 0 0 1px var(--accent),0 0 20px var(--glow)}
+.ibtn:hover,.ibtn:focus-visible{background:var(--accent);color:var(--bg);border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 0 26px var(--glow)}
+.thumb{transition:border-color .25s,box-shadow .25s}
+.thumb:hover,.thumb:focus-visible{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 0 24px var(--glow)}
+nav a,nav .logo{transition:color .25s,text-shadow .25s}
+nav a:hover{color:var(--accent);text-shadow:0 0 14px var(--glow)}
+nav .logo:hover{color:var(--accent);text-shadow:0 0 16px var(--glow)}
+nav a.logo{color:var(--text);cursor:pointer}
+.ibtn:hover,.ibtn:focus-visible{background-color:var(--c,var(--accent));color:#fff;border-color:transparent;box-shadow:0 10px 22px -8px var(--c,var(--accent)),0 0 26px color-mix(in srgb,var(--c,var(--accent)) 55%,transparent)}
+.ibtn:not([style]):hover,.ibtn:not([style]):focus-visible{color:var(--bg)}
+html,body{width:100%}
+img,svg{max-width:100%}
+@media (min-width:900px){#experience,#education{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#experience h2,#education h2{grid-column:1/-1;margin-bottom:6px}#experience .card,#education .card{margin:0}}
+@media (max-width:480px){.hero{padding:36px 0 32px}section{padding:32px 0}.card{padding:18px}.ibtn{width:50px;height:50px}}
+nav a.logo{display:inline-flex;align-items:center;gap:10px}
+.av{width:38px;height:38px;border-radius:50%;object-fit:cover;object-position:center 25%;border:2px solid var(--accent);transition:box-shadow .25s}
+.logo:hover .av{box-shadow:0 0 14px var(--glow)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(24px,5vw,72px);align-items:center}
+.hero>:not(.blob):not(.photo){grid-column:1}
+.hero .tag,.hero .btns{justify-self:start}
+.photo{grid-column:2;grid-row:1/span 6;width:clamp(210px,26vw,380px);aspect-ratio:1;border-radius:50%;padding:6px;background:linear-gradient(135deg,var(--accent),var(--accent-soft));box-shadow:0 0 0 1px var(--line),0 18px 50px -18px var(--glow);animation-delay:.3s!important}
+.photo img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 22%;border:4px solid var(--bg)}
+@media (max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.photo{grid-column:1;grid-row:auto;order:-1;width:150px;margin-bottom:22px}}
+.ibtn.gm img{width:26px;height:auto;display:block;transition:scale .25s}
+.ibtn.gm:hover,.ibtn.gm:focus-visible{background-color:var(--surface);border-color:#EA4335}
+.ibtn.gm:hover img{scale:1.15}
+@media (min-width:721px){.hero{grid-template-columns:auto minmax(0,1fr)}.hero>:not(.blob):not(.photo){grid-column:2}.photo{grid-column:1}}
+.hero h1{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:700;letter-spacing:.01em}
+.wrap{overflow-x:clip;--dx:80px}
+@media (max-width:600px){.wrap{--dx:38px}}
+@keyframes up{from{opacity:0;transform:translateX(calc(var(--dx,80px)*1.3))}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(calc(var(--dx,80px)*-1.3))}to{opacity:1;transform:none}}
+.photo{animation:inL 1s .1s cubic-bezier(.2,.7,.2,1) forwards!important}
+html.js .reveal.fl{transform:translateX(calc(var(--dx)*-1))}
+html.js .reveal.fr{transform:translateX(var(--dx))}
+html.js .reveal.fl.in,html.js .reveal.fr.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html.js .reveal.fl,html.js .reveal.fr{opacity:1;transform:none}}
+.wrap{--dy:70px}
+@media (max-width:600px){.wrap{--dy:44px}}
+@keyframes up{from{opacity:0;transform:translateY(calc(var(--dy,70px)*1.2))}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateY(calc(var(--dy,70px)*1.2))}to{opacity:1;transform:none}}
+html.js .reveal.fl,html.js .reveal.fr{transform:translateY(var(--dy));transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.fl.in,html.js .reveal.fr.in{opacity:1;transform:none}
+:root{--accent2:#7c3aed;--on:#fff;--bg:#f6f7fc;--line:#e3e5f2}
+@media (prefers-color-scheme:dark){:root:not([data-theme='light']){--accent2:#c4b5fd;--on:#14122b;--bg:#0f111c;--surface:#171a2b;--line:#262a40;--muted:#a1a7c0;--text:#eceefb}}
+:root[data-theme='dark']{--accent2:#c4b5fd;--on:#14122b;--bg:#0f111c;--surface:#171a2b;--line:#262a40;--muted:#a1a7c0;--text:#eceefb}
+html{scrollbar-width:thin;scrollbar-color:var(--accent) var(--bg)}
+::selection{background:var(--accent);color:var(--on)}
+body{counter-reset:sec;background-image:radial-gradient(60rem 40rem at 8% -5%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 60%),radial-gradient(50rem 36rem at 100% 35%,color-mix(in srgb,var(--accent2) 13%,transparent),transparent 60%),radial-gradient(color-mix(in srgb,var(--text) 9%,transparent) 1px,transparent 1.3px);background-size:auto,auto,28px 28px;background-attachment:fixed,fixed,scroll}
+.progress{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;z-index:40;background:linear-gradient(90deg,var(--accent),var(--accent2));box-shadow:0 0 10px var(--glow)}
+nav{background:color-mix(in srgb,var(--bg) 70%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
+nav ul a{position:relative;padding-bottom:2px}
+nav ul a::after{content:'';position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));scale:0 1;transform-origin:left;transition:scale .3s}
+nav ul a.active{color:var(--accent)}
+nav ul a.active::after,nav ul a:hover::after{scale:1 1}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(18deg)}}
+.photo{position:relative;isolation:isolate}
+.photo::before{content:'';position:absolute;inset:-4.75px;border-radius:50%;z-index:-1;background:conic-gradient(from 0deg,var(--accent),var(--accent2),#38bdf8,var(--accent));animation:spin 9s linear infinite}
+.hero::before{content:'';position:absolute;z-index:-1;width:84px;height:84px;border:2px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:26px;top:6%;right:4%;animation:floaty 9s ease-in-out infinite}
+.hero::after{content:'';position:absolute;z-index:-1;width:200px;height:200px;border-radius:50%;background:var(--accent2);opacity:.13;filter:blur(50px);left:-60px;bottom:-30px;animation:drift 18s ease-in-out infinite alternate-reverse}
+section{border-top:0;position:relative}
+section::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--line) 15%,var(--line) 85%,transparent)}
+section h2{font-size:clamp(1.7rem,3vw,2.2rem)}
+section h2::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);font-family:Inter,system-ui,sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.12em;color:var(--accent);margin-right:12px;vertical-align:middle}
+section h2::after{content:'';display:block;width:56px;height:4px;border-radius:4px;margin-top:10px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.contact h2::after{margin-inline:auto}
+.card{border-radius:16px;position:relative;background-image:linear-gradient(90deg,var(--accent),var(--accent2));background-size:100% 3px;background-repeat:no-repeat;background-position:top;box-shadow:0 1px 2px color-mix(in srgb,var(--text) 6%,transparent),0 14px 34px -22px color-mix(in srgb,var(--accent) 45%,transparent)}
+#experience,#education{display:block}
+#experience .card,#education .card{margin:0 0 20px 36px;max-width:1100px}
+#experience .card::before,#education .card::before{content:'';position:absolute;left:-31px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft),0 0 14px var(--glow)}
+#experience .card::after,#education .card::after{content:'';position:absolute;left:-25px;top:42px;bottom:-24px;width:2px;background:linear-gradient(var(--accent),color-mix(in srgb,var(--accent) 12%,transparent))}
+#experience .card:last-child::after,#education .card:last-child::after{display:none}
+.btn.p{background:linear-gradient(135deg,var(--accent),var(--accent2));border-color:transparent;color:var(--on)}
+.hero.reset>*{animation:none!important;opacity:0!important}
+.photo{padding:5px}
+body{background-attachment:scroll}
+nav{-webkit-backdrop-filter:none;backdrop-filter:none;background:color-mix(in srgb,var(--bg) 94%,transparent)}
+.blob{filter:none;background:radial-gradient(circle,var(--accent),transparent 68%);opacity:.18;will-change:transform}
+.hero::after{filter:none;background:radial-gradient(circle,var(--accent2),transparent 68%);opacity:.2;will-change:transform}
+.hero .tag{animation:up .8s .05s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1{animation:up .8s .2s cubic-bezier(.2,.7,.2,1) forwards;background-size:100% 100%}
+.photo::before{will-change:transform}
+.hero.reset .blob,.hero.reset::before,.hero.reset::after,.hero.reset .photo::before{animation-play-state:paused}
+.progress{width:100%;transform:scaleX(0);transform-origin:left;will-change:transform;box-shadow:none}
+.btn{display:inline-flex;align-items:center}
+.btn svg{width:18px;height:18px;margin-right:8px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#cv{display:none}
+#cv h1{font:700 24pt 'Josefin Sans',Arial,sans-serif;margin:0;color:#111;letter-spacing:.01em;background:none;-webkit-text-fill-color:#111;animation:none;opacity:1}
+#cv .cvrole{font:600 11.5pt Inter,Arial,sans-serif;color:#4f46e5;margin:3px 0 6px;min-height:0}
+#cv .cvcontact{font-size:9.5pt;color:#444;text-align:left;border-bottom:2px solid #4f46e5;padding-bottom:8px;margin-bottom:4px}
+#cv a{color:#4f46e5;text-decoration:none}
+#cv h2{font:700 10.5pt Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#4f46e5;margin:11px 0 5px;padding-bottom:3px;border-bottom:1px solid #ddd}
+#cv h3{font:600 11pt Inter,Arial,sans-serif;margin:0;color:#111}
+#cv p{margin:0;color:#222}
+#cv .item{margin-bottom:6px;break-inside:avoid}
+#cv .meta{color:#555;font-size:9.5pt;margin:0 0 2px}
+#cv ul{margin:3px 0 0;padding-left:18px}#cv li{margin-bottom:2px}
+@media print{
+@page{size:A4;margin:12mm 14mm}
+html,body{background:#fff!important;background-image:none!important}
+body>*:not(#cv){display:none!important}
+#cv{display:block;color:#111;font:10pt/1.42 Inter,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div>
+<div class="wrap">
+<nav>
+<a class="logo" href="#top" aria-label="Back to top"><img class="av" src="assets/images/avatar.jpg" alt="" width="112" height="112">MHB</a>
+<ul><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<header class="hero">
+<div class="blob"></div>
+<div class="photo"><img src="assets/images/profile.jpg" alt="Portrait of Majbaul Hossain Bhuiyan" width="560" height="560"></div>
+<span class="tag">Dhaka, Bangladesh</span>
+<h1>Majbaul Hossain Bhuiyan</h1>
+<div class="role"><span id="typed"></span><span class="cursor"></span></div>
+<p>Executive in Company Secretariat &amp; Share at Biopharma Limited. Corporate governance and shareholder affairs, backed by a computer science &amp; engineering degree and an MBA in Finance.</p>
+<div class="btns">
+<button class="btn" id="cvbtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download CV</button>
+<a class="btn p" href="#contact">Get in touch</a>
+<a class="ibtn" href="https://www.linkedin.com/in/akib-mhb" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn" style="--c:#0A66C2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<div class="grid">
+<div class="card"><h3>Corporate governance</h3><p>Supporting compliance with the Companies Act and securities laws.</p></div>
+<div class="card"><h3>Shareholder affairs</h3><p>Share issuance and transfer support, with shareholder and regulator coordination.</p></div>
+<div class="card"><h3>Tech-minded</h3><p>A CS background with certifications in MIS, cybersecurity and generative AI.</p></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="card">
+<h3>Executive, Company Secretariat &amp; Share</h3>
+<div class="meta">Biopharma Limited · Oct 2024 – Present · Dhaka</div>
+<ul>
+<li>Prepare and manage statutory filings, board resolutions and meeting documentation.</li>
+<li>Maintain statutory registers and records.</li>
+<li>Coordinate with regulatory bodies, shareholders and internal stakeholders.</li>
+<li>Support share issuance and transfers.</li>
+<li>Help organize board meetings, AGMs and other corporate events.</li>
+<li>Provide technical and administrative support to the Company Secretary.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Student Counselor</h3>
+<div class="meta">Study Pro Global · Apr 2024 – Jul 2024 · Dhaka</div>
+<ul>
+<li>Gave academic guidance, personal counseling and career advice.</li>
+<li>Ran workshops on study skills and time management.</li>
+<li>Connected students with resources and kept accurate progress records.</li>
+</ul>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card"><h3>MBA (Professional), Finance</h3><div class="meta">Jagannath University, Dhaka · January 2025</div></div>
+<div class="card"><h3>B.Sc. in Computer Science</h3><div class="meta">Daffodil International University · 2020 – December 2023</div></div>
+<div class="card"><h3>HSC, Science</h3><div class="meta">Al Haj Noor Mia University College · 2017 – 2019</div></div>
+<div class="card"><h3>Dakhil, Science</h3><div class="meta">Tanjimul Ummah Cadet Madrasha · 2016 – 2017</div></div>
+</section>
+
+<section id="skills">
+<h2>Skills &amp; Certifications</h2>
+<div class="chips">
+<span class="chip">Management Information Systems (MIS)</span>
+<span class="chip">Generative AI Studio</span>
+<span class="chip">Artificial Intelligence</span>
+</div>
+<h3 style="margin:28px 0 14px;font-size:1.2rem">Certifications</h3>
+<div class="certs">
+<article class="card cert"><button class="thumb" type="button" aria-label="View Databricks Generative AI certificate"><img src="assets/images/cert-databricks-genai.jpg" alt="Databricks Get Started with Databricks for Generative AI certificate" loading="lazy" width="800" height="566"></button><h3>Get Started with Databricks for Generative AI</h3><div class="meta">Databricks · Simplilearn SkillUP · 11 Nov 2026</div><a class="verify" href="https://simpli-web.app.link/e/YCA8Lk0KY7b" target="_blank" rel="noopener">Verify ↗</a></article>
+<article class="card cert"><button class="thumb" type="button" aria-label="View HP LIFE certificate of completion"><img src="assets/images/cert-hp-life-cybersecurity.jpg" alt="HP LIFE certificate of completion" loading="lazy" width="800" height="565"></button><h3>Introduction to Cybersecurity Awareness</h3><div class="meta">HP LIFE · HP Foundation · 27 Sep 2026</div><a class="verify" href="https://www.life-global.org/certificate/882b9431-82cf-40ee-9f72-6d943f23c919" target="_blank" rel="noopener">Verify ↗</a></article>
+<article class="card cert"><button class="thumb" type="button" aria-label="View Microsoft Data Analyst 101 certificate"><img src="assets/images/cert-data-analyst-101.jpg" alt="Microsoft Data Analyst 101 certificate" loading="lazy" width="800" height="566"></button><h3>Data Analyst 101</h3><div class="meta">Microsoft · Simplilearn SkillUP · 25 Sep 2026</div><a class="verify" href="https://simpli-web.app.link/e/xhG7wX8DY7b" target="_blank" rel="noopener">Verify ↗</a></article>
+<article class="card cert"><button class="thumb" type="button" aria-label="View UniAthena certificate of completion"><img src="assets/images/cert-uniathena-mis.jpg" alt="UniAthena certificate of completion" loading="lazy" width="800" height="570"></button><h3>Basics of MIS Implementation &amp; Applications</h3><div class="meta">UniAthena × Cambridge International Qualifications · 24 Sep 2026</div><a class="verify" href="https://uniathena.com/verify/certificate?certID=3705-1830-4703" target="_blank" rel="noopener">Verify ↗</a></article>
+<article class="card cert"><button class="thumb" type="button" aria-label="View Google Cloud certificate of completion"><img src="assets/images/cert-google-genai-studio.jpg" alt="Google Cloud certificate of completion" loading="lazy" width="800" height="565"></button><h3>Introduction to Generative AI Studio</h3><div class="meta">Google Cloud · Simplilearn SkillUP · 21 Sep 2026</div><a class="verify" href="https://simpli-web.app.link/e/WVDXevDIG6b" target="_blank" rel="noopener">Verify ↗</a></article>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Connect</h2>
+<div class="icons">
+<a class="ibtn gm" href="mailto:majbaul.cse@gmail.com" aria-label="Gmail" title="Gmail" style="--c:#EA4335"><img src="assets/images/gmail.png" alt="" width="26"></a>
+<a class="ibtn" href="https://wa.me/8801644213613" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" style="--c:#25D366"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<a class="ibtn" href="https://www.linkedin.com/in/akib-mhb" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn" style="--c:#0A66C2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+<a class="ibtn" href="https://www.facebook.com/share/1A6yQiFnT1/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" style="--c:#1877F2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+</div>
+</section>
+</div>
+<footer>© 2026 Majbaul Hossain Bhuiyan</footer>
+<script>
+(function(){
+var root=document.documentElement;root.classList.add('js');
+var els=document.querySelectorAll('section h2,.card,.chip,.contact p,.contact .btns,section h3[style]');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.12){e.target.classList.add('in')}else if(!e.isIntersecting){e.target.classList.remove('in')}})},{threshold:[0,.12]});
+els.forEach(function(el){var sib=Array.prototype.indexOf.call(el.parentNode.children,el);var off=el.parentNode.firstElementChild.tagName==='H2'?1:0;el.classList.add('reveal',(el.tagName==='H2'||(sib-off)%2===0)?'fl':'fr');el.style.transitionDelay=Math.min(sib*70,420)+'ms';io.observe(el)});
+var roles=['Company Secretariat','Finance','MIS'],ti=document.getElementById('typed'),ri=0,ci=0,del=false;
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){ti.textContent=roles.join(' · ')}else{(function tick(){var w=roles[ri];ci+=del?-1:1;ti.textContent=w.slice(0,ci);var d=del?45:90;if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=350}setTimeout(tick,d)})()}
+var logo=document.querySelector('a.logo');if(logo)logo.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})});
+var prog=document.getElementById('prog'),links=document.querySelectorAll('nav ul a');
+function onScroll(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;prog.style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')';if(h.scrollTop<200)links.forEach(function(a){a.classList.remove('active')})}
+var tk=false;window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){onScroll();tk=false})}},{passive:true});onScroll();
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&document.documentElement.scrollTop>=200){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
+var heroEl=document.querySelector('.hero');if(heroEl){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){requestAnimationFrame(function(){heroEl.classList.remove('reset')})}else{heroEl.classList.add('reset')}})},{threshold:0}).observe(heroEl)}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function buildCV(){
+var old=document.getElementById('cv');if(old)old.remove();
+var q=function(s){return document.querySelector(s)},qa=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var cv=mk('div');cv.id='cv';
+cv.appendChild(mk('h1',0,q('.hero h1').textContent));
+var first=q('#experience .card');
+if(first){cv.appendChild(mk('div','cvrole',first.querySelector('h3').textContent+' at '+first.querySelector('.meta').textContent.split(' \u00b7 ')[0]))}
+var ct=mk('div','cvcontact');
+var loc=q('.hero .tag');if(loc)ct.appendChild(document.createTextNode(loc.textContent+'  |  '));
+var mail=q('a[href^="mailto:"]');
+if(mail){var m=mk('a',0,mail.getAttribute('href').replace('mailto:',''));m.href=mail.getAttribute('href');ct.appendChild(m)}
+var li=q('a[href*="linkedin.com"]');
+if(li){ct.appendChild(document.createTextNode('  |  '));var l=mk('a',0,li.href.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''));l.href=li.href;ct.appendChild(l)}
+cv.appendChild(ct);
+function sec(t){cv.appendChild(mk('h2',0,t))}
+var hp=q('.hero p');if(hp){sec('Profile');cv.appendChild(mk('p',0,hp.textContent))}
+sec('Experience');
+qa('#experience .card').forEach(function(c){var it=mk('div','item');it.appendChild(mk('h3',0,c.querySelector('h3').textContent));it.appendChild(mk('div','meta',c.querySelector('.meta').textContent));var ul=mk('ul');qa_in(c,'li').forEach(function(x){ul.appendChild(mk('li',0,x.textContent))});if(ul.children.length)it.appendChild(ul);cv.appendChild(it)});
+sec('Education');
+qa('#education .card').forEach(function(c){var it=mk('div','item');it.appendChild(mk('h3',0,c.querySelector('h3').textContent));it.appendChild(mk('div','meta',c.querySelector('.meta').textContent));cv.appendChild(it)});
+var sk=qa('#skills .chips .chip').map(function(x){return x.textContent});
+if(sk.length){sec('Skills');cv.appendChild(mk('p',0,sk.join('  \u00b7  ')))}
+var certs=qa('#skills .cert');
+if(certs.length){sec('Certifications');certs.forEach(function(c){var it=mk('div','item');it.appendChild(mk('h3',0,c.querySelector('h3').textContent));var mt=mk('div','meta',c.querySelector('.meta').textContent);var v=c.querySelector('a.verify');if(v){mt.appendChild(document.createTextNode('  \u00b7  '));var a=mk('a',0,'Verify');a.href=v.href;mt.appendChild(a)}it.appendChild(mt);cv.appendChild(it)})}
+document.body.appendChild(cv)}
+function qa_in(el,s){return Array.prototype.slice.call(el.querySelectorAll(s))}
+var cvTitle=document.title;
+window.addEventListener('afterprint',function(){document.title=cvTitle;var c=document.getElementById('cv');if(c)c.remove()});
+var cvb=document.getElementById('cvbtn');
+if(cvb)cvb.addEventListener('click',function(){cvTitle=document.title;document.title='Majbaul_Hossain_Bhuiyan_CV';buildCV();setTimeout(function(){window.print()},50)});
+var lb;function closeLb(){if(lb){lb.remove();lb=null}}
+document.querySelectorAll('.thumb').forEach(function(b){b.addEventListener('click',function(){closeLb();lb=document.createElement('div');lb.className='lb';var i=document.createElement('img');i.src=b.querySelector('img').src;i.alt=b.querySelector('img').alt;lb.appendChild(i);lb.addEventListener('click',closeLb);document.body.appendChild(lb)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
+})();
+</script>
+</body>
+</html>
